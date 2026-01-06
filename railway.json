@@ -1,0 +1,5 @@
+{
+    "static": true,
+    "build": "flutter build web",
+    "output": "build/web"
+}
