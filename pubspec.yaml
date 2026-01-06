@@ -1,0 +1,138 @@
+# name: flutter_application_1
+# description: "A new Flutter project."
+# publish_to: 'none'
+# version: 1.0.0+1
+
+# environment:
+#   sdk: ">=3.10.0 <4.0.0"
+
+
+# dependencies:
+#   flutter:
+#     sdk: flutter
+#   cupertino_icons: ^1.0.8
+#   http: ^1.1.0
+#   firebase_core: ^2.25.0
+#   cloud_functions: ^4.5.0
+#   flutter_tts: ^3.8.5
+#   speech_to_text: ^6.6.0
+#   shared_preferences: ^2.1.1
+#   cloud_firestore: ^4.17.5
+
+# dev_dependencies:
+#   flutter_test:
+#     sdk: flutter
+#   flutter_lints: ^6.0.0
+
+# flutter:
+#   uses-material-design: true
+
+#   assets:
+  
+#     - assets/images/places/hyderabad.jpg 
+#     - assets/images/places/delhi.jpg 
+#     - assets/images/places/jaipur.jpg 
+#     - assets/images/places/goa.jpg 
+#     - assets/images/places/hyderabad_places/charminar.jpg 
+#     - assets/images/places/hyderabad_places/golconda.jpg 
+#     - assets/images/places/hyderabad_places/chowmahalla.jpg 
+#     - assets/images/places/hyderabad_places/qutb_shahi.jpg 
+#     - assets/images/places/hyderabad_places/mecca_masjid.jpg 
+#     - assets/images/places/hyderabad_places/paigah_tombs.jpg 
+#     - assets/images/places/hyderabad_places/birla_mandir.jpg 
+#     - assets/images/places/hyderabad_places/jagannath_temple.jpg 
+#     - assets/images/places/hyderabad_places/chilkur_balaji.jpg 
+#     - assets/images/places/hyderabad_places/sanghi_temple.jpg 
+#     - assets/images/places/hyderabad_places/salar_jung.jpg 
+#     - assets/images/places/hyderabad_places/nizam_museum.jpg 
+#     - assets/images/places/hyderabad_places/hussain_sagar.jpg 
+#     - assets/images/places/hyderabad_places/necklace_road.jpg 
+#     - assets/images/places/hyderabad_places/lumbini_park.jpg 
+#     - assets/images/places/hyderabad_places/kbr_park.jpg 
+#     - assets/images/places/hyderabad_places/sanjeevaiah_park.jpg 
+#     - assets/images/places/hyderabad_places/durgam_cheruvu.jpg 
+#     - assets/images/places/hyderabad_places/ramoji.jpg 
+#     - assets/images/places/hyderabad_places/inorbit.jpg 
+#     - assets/images/places/hyderabad_places/ikea.jpg 
+#     - assets/images/places/hyderabad_places/shilparamam.jpg 
+#     - assets/images/places/hyderabad_places/hitec_city.jpg 
+#     - assets/images/places/hyderabad_places/laad_bazaar.jpg 
+#     - assets/images/places/hyderabad_places/tank_bund.jpg 
+#     - assets/images/places/hyderabad_places/zoo.jpg 
+#     - assets/images/places/hyderabad_places/wonderla.jpg 
+#     - assets/images/guides/charminar_guide.jpg
+#     - assets/images/guides/golconda_guide.jpg
+#     - assets/images/guides/chowmahalla_guide.jpg
+#     - assets/images/guides/qutub_guide.jpg
+#     - assets/images/guides/mecca_masjid_guide.jpg
+#     - assets/images/guides/birla_guide.jpg
+#     - assets/images/guides/salar_jung_guide.jpg
+#     - assets/images/guides/hussain_guide.jpg
+#     - assets/images/guides/necklace_guide.jpg
+#     - assets/images/guides/lubmni_guide.jpg
+#     - assets/images/guides/ramoji_guide.jpg
+#     - assets/images/guides/inorbit_guide.jpg
+#     - assets/images/guides/ikea_guide.jpg
+#     - assets/images/guides/shilparamam_guide.jpg
+#     - assets/images/guides/hitec_guide.jpg
+#     - assets/images/guides/ladbazar.jpg
+#     - assets/images/guides/tankbund_guide.jpg
+#     - assets/images/guides/zoo_guide.jpg
+#     - assets/images/guides/wonderla_guide.jpg
+#     - assets/images/guides/paigah_guide.jpg
+#     - assets/images/guides/jagannath_guide.jpg
+#     - assets/images/guides/chilkur_guide.jpg
+#     - assets/images/guides/sanghi_guide.jpg
+#     - assets/images/guides/nizam_guide.jpg
+#     - assets/images/guides/kbr_guide.jpg
+#     - assets/images/guides/sanjeeviah_guide.jpg
+
+
+
+
+
+
+
+
+
+
+
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  firebase_core: ^2.25.0
+  cloud_functions: ^4.5.0
+  flutter_tts: ^3.8.5
+  speech_to_text: ^6.6.0
+  shared_preferences: ^2.1.1
+  cloud_firestore: ^4.17.5
+  url_launcher: ^6.2.6
+  confetti: ^0.7.0
+  image_picker: ^0.8.7+5
+  google_maps_flutter: ^2.3.0
+  firebase_storage: ^11.2.0 
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/places/hyderabad_places/
+    - assets/images/places/
+    - assets/images/guides/
+

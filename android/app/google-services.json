@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "287382814250",
+    "project_id": "visto-4e7f6",
+    "storage_bucket": "visto-4e7f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287382814250:android:9e29b656486e586d3fcd53",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwamHOEl4wu8ZSelcobnWU7I7gPvp1ZDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
